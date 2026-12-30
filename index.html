@@ -279,6 +279,8 @@ aside{position:sticky;top:var(--gutter)}
 .layout .end{width:min(63%,76svh);margin-inline:auto}
 .layout footer{width:100%;margin-top:clamp(87px,11vw,168px);padding:18px 0 0}
 .layout footer a{min-height:44px}
+.layout footer a[rel="me"]{margin-right:auto}
+@media(max-width:440px){.layout footer{flex-wrap:wrap;row-gap:0}.layout footer span{flex-basis:100%}}
 .layout .show{scroll-margin-block:30px}
 #fold{display:none}
 @media(min-width:861px) and (max-height:600px){
@@ -329,7 +331,7 @@ aside{position:sticky;top:var(--gutter)}
 <div class="row solo small"><figure id="lake"><button class="show" type="button" data-name="The lake" aria-haspopup="dialog" aria-label="Enlarge photograph. Overhanging branches frame a blue lake. A low line of trees runs along the far bank."><img class="" src="images/lake-under-branches.jpg" width="1206" height="2144" alt="Overhanging branches frame a blue lake. A low line of trees runs along the far bank." loading="lazy"></button></figure></div>
 <div class="row diptych tide"><figure id="boat"><button class="show" type="button" data-name="The boat" aria-haspopup="dialog" aria-label="Enlarge photograph. A small white boat floats in clear blue water off a row of houses. Rocks are visible below the surface."><img class="" src="images/white-boat-in-blue-water.jpg" width="1206" height="2144" alt="A small white boat floats in clear blue water off a row of houses. Rocks are visible below the surface." loading="lazy"></button></figure><figure id="shore"><button class="show" type="button" data-name="The shore" aria-haspopup="dialog" aria-label="Enlarge photograph. Foam washes between black rocks and across wet sand, seen from above."><img class="" src="images/surf-on-rocky-shore.jpg" width="1206" height="2144" alt="Foam washes between black rocks and across wet sand, seen from above." loading="lazy"></button></figure></div>
 <div class="row solo end"><figure id="sea"><button class="show" type="button" data-name="The sea" aria-haspopup="dialog" aria-label="Enlarge photograph. Open sea under grey clouds. A strip of blue sky runs just above the horizon."><img class="" src="images/open-sea-under-clouds.jpg" width="1206" height="2144" alt="Open sea under grey clouds. A strip of blue sky runs just above the horizon." loading="lazy"></button></figure></div></main>
-<footer><span>Photographs by Suresh Gehlot</span><a href="#top">Back to the top  ↑</a></footer>
+<footer><span>Photographs by Suresh Gehlot</span><a href="https://github.com/gehlotsuresh" rel="me" aria-label="Suresh Gehlot on GitHub">GitHub</a><a href="#top">Back to the top  ↑</a></footer>
 </div></div><dialog id="viewer" aria-label="Photograph viewer">
 <div class="topline"><span id="count" class="count"></span><button id="zoom" type="button">Zoom in</button><button type="button" id="close" autofocus>Close</button></div>
 <div class="stage" id="stage" role="group" aria-label="Enlarged photograph" tabindex="-1"></div>
