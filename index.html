@@ -4,12 +4,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Photographs by Suresh Gehlot</title>
 <meta name="author" content="Suresh Gehlot">
-<meta name="description" content="Nine photographs by Suresh Gehlot, from painted timber windows, Qutub Minar and Taktsang to a blue lake and the open sea.">
+<meta name="description" content="Ten photographs by Suresh Gehlot, from painted windows and two libraries to Taktsang, a blue lake and the open sea.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://gehlotsuresh.github.io/photographs/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Photographs by Suresh Gehlot">
-<meta property="og:description" content="Nine photographs by Suresh Gehlot, from painted timber windows, Qutub Minar and Taktsang to a blue lake and the open sea.">
+<meta property="og:description" content="Ten photographs by Suresh Gehlot, from painted windows and two libraries to Taktsang, a blue lake and the open sea.">
 <meta property="og:url" content="https://gehlotsuresh.github.io/photographs/">
 <meta property="og:image" content="https://gehlotsuresh.github.io/photographs/images/painted-timber-windows.jpg">
 <meta property="og:image:alt" content="Two rows of painted timber windows below a wide overhanging roof, seen from the ground.">
@@ -20,7 +20,7 @@
   "@type": "ImageGallery",
   "name": "Photographs by Suresh Gehlot",
   "url": "https://gehlotsuresh.github.io/photographs/",
-  "description": "Nine photographs by Suresh Gehlot, from painted timber windows, Qutub Minar and Taktsang to a blue lake and the open sea.",
+  "description": "Ten photographs by Suresh Gehlot, from painted windows and two libraries to Taktsang, a blue lake and the open sea.",
   "creator": {
     "@type": "Person",
     "name": "Suresh Gehlot"
@@ -71,6 +71,19 @@
       "contentUrl": "https://gehlotsuresh.github.io/photographs/images/hanging-lights-in-library.jpg",
       "description": "Long white lamps hang between curved library shelves above a seating area on the floor below.",
       "url": "https://gehlotsuresh.github.io/photographs/#library",
+      "creator": {
+        "@type": "Person",
+        "name": "Suresh Gehlot"
+      },
+      "creditText": "Suresh Gehlot",
+      "encodingFormat": "image/jpeg"
+    },
+    {
+      "@type": "ImageObject",
+      "name": "The reading room",
+      "contentUrl": "https://gehlotsuresh.github.io/photographs/images/library-orange-table.jpg",
+      "description": "An orange U-shaped table curves around the library floor beneath tall bookcases and arched windows.",
+      "url": "https://gehlotsuresh.github.io/photographs/#reading-room",
       "creator": {
         "@type": "Person",
         "name": "Suresh Gehlot"
@@ -315,19 +328,37 @@ aside{position:sticky;top:var(--gutter)}
  .layout footer{margin:68px auto 0;width:calc(100% - 40px);padding-block:15px}
 }
 @media(prefers-reduced-motion:no-preference){.layout .thumbs a{transition:outline-color .15s}}
+.layout .thumbs {grid-template-columns:repeat(3,minmax(0,1fr))}
+.layout .libraries {display:grid;align-items:center;grid-template-columns:1fr 1fr;
+  gap:clamp(22px,4vw,65px);width:min(100%,110svh);margin-inline:auto}
+.layout .cliff {width:min(58%,58svh);margin-inline:auto 9%}
+@media(min-width:861px) {
+  .layout .thumbs {width:min(100%,max(142px,calc(38svh - 77px)))}
+  .layout #index{margin-top:clamp(18px,3.5vh,47px)}
+}
+@media(min-width:861px) and (max-height:540px){.layout aside{position:static}}
+@media(max-width:860px){
+  .layout #index{width:min(100%,264px,max(174px,calc(39svh - 75px)))}
+  .layout .libraries{display:block;width:100%}
+  .layout .libraries figure:first-child{width:min(79%,59svh);margin-inline:5% auto}
+  .layout .libraries figure+figure{width:min(86%,59svh);margin:clamp(30px,10vw,64px) 4% 0 auto}
+  .layout .row+.libraries,.layout .row+.cliff{margin-top:clamp(58px,15vw,124px)}
+  .layout .cliff{width:min(81%,57svh);margin-inline:auto}
+}
 </style></head>
 <body id="top">
 <div class="layout">
 <aside aria-label="Photograph index">
 <header><div class="credit">Suresh Gehlot</div><div class="head"><h1>Photographs</h1>
 <button type="button" id="fold" aria-label="Toggle photograph index" aria-controls="index" aria-expanded="true"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" fill="currentColor"><path d="M0 0h5v5H0zM7 0h5v5H7zM0 7h5v5H0zM7 7h5v5H7z"/></svg><span id="foldLabel">Index</span></button></div></header>
-<section id="index"><div class="thumbs" style="--total:9"><a href="#timber-windows" aria-label="Go to Painted windows"><img class="" src="images/painted-timber-windows.jpg" width="2144" height="1206" alt="" loading="lazy"></a><a href="#stone-arch" aria-label="Go to The arch"><img class="" src="images/sunlit-stone-arch.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#qutub-minar" aria-label="Go to Qutub Minar"><img class="" src="images/qutub-minar-at-night.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#library" aria-label="Go to The library"><img class="trim" src="images/hanging-lights-in-library.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#taktsang" aria-label="Go to Taktsang"><img class="" src="images/taktsang-monastery-in-cloud.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#lake" aria-label="Go to The lake"><img class="" src="images/lake-under-branches.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#boat" aria-label="Go to The boat"><img class="" src="images/white-boat-in-blue-water.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#shore" aria-label="Go to The shore"><img class="" src="images/surf-on-rocky-shore.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#sea" aria-label="Go to The sea"><img class="" src="images/open-sea-under-clouds.jpg" width="1206" height="2144" alt="" loading="lazy"></a></div>
-<div class="under" aria-hidden="true"><span id="position">1 / 9</span><span id="moment">Painted windows</span></div>
+<section id="index"><div class="thumbs" style="--total:10"><a href="#timber-windows" aria-label="Go to Painted windows"><img class="" src="images/painted-timber-windows.jpg" width="2144" height="1206" alt="" loading="lazy"></a><a href="#stone-arch" aria-label="Go to The arch"><img class="" src="images/sunlit-stone-arch.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#qutub-minar" aria-label="Go to Qutub Minar"><img class="" src="images/qutub-minar-at-night.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#library" aria-label="Go to The library"><img class="trim" src="images/hanging-lights-in-library.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#reading-room" aria-label="Go to The reading room"><img class="" src="images/library-orange-table.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#taktsang" aria-label="Go to Taktsang"><img class="" src="images/taktsang-monastery-in-cloud.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#lake" aria-label="Go to The lake"><img class="" src="images/lake-under-branches.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#boat" aria-label="Go to The boat"><img class="" src="images/white-boat-in-blue-water.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#shore" aria-label="Go to The shore"><img class="" src="images/surf-on-rocky-shore.jpg" width="1206" height="2144" alt="" loading="lazy"></a><a href="#sea" aria-label="Go to The sea"><img class="" src="images/open-sea-under-clouds.jpg" width="1206" height="2144" alt="" loading="lazy"></a></div>
+<div class="under" aria-hidden="true"><span id="position">1 / 10</span><span id="moment">Painted windows</span></div>
 <div class="single-rail"><a href="#timber-windows">Buildings</a><a href="#lake">Water</a></div>
 </section></aside>
 <div class="paper"><main><div class="row wide"><figure id="timber-windows"><button class="show" type="button" data-name="Painted windows" aria-haspopup="dialog" aria-label="Enlarge photograph. Two rows of painted timber windows below a wide overhanging roof, seen from the ground."><img class="" src="images/painted-timber-windows.jpg" width="2144" height="1206" alt="Two rows of painted timber windows below a wide overhanging roof, seen from the ground." fetchpriority="high"></button></figure></div>
 <div class="row diptych dusk"><figure id="stone-arch"><button class="show" type="button" data-name="The arch" aria-haspopup="dialog" aria-label="Enlarge photograph. An arch in shadow frames a sunlit stone screen. A strip of blue sky shows on the right."><img class="" src="images/sunlit-stone-arch.jpg" width="1206" height="2144" alt="An arch in shadow frames a sunlit stone screen. A strip of blue sky shows on the right." loading="lazy"></button></figure><figure id="qutub-minar"><button class="show" type="button" data-name="Qutub Minar" aria-haspopup="dialog" aria-label="Enlarge photograph. Qutub Minar lit from below against the night sky, with its base hidden by trees."><img class="" src="images/qutub-minar-at-night.jpg" width="1206" height="2144" alt="Qutub Minar lit from below against the night sky, with its base hidden by trees." loading="lazy"></button></figure></div>
-<div class="row offset"><figure id="library"><button class="show" type="button" data-name="The library" aria-haspopup="dialog" aria-label="Enlarge photograph. Long white lamps hang between curved library shelves above a seating area on the floor below."><img class="trim" src="images/hanging-lights-in-library.jpg" width="1206" height="2144" alt="Long white lamps hang between curved library shelves above a seating area on the floor below." loading="lazy"></button></figure><figure id="taktsang"><button class="show" type="button" data-name="Taktsang" aria-haspopup="dialog" aria-label="Enlarge photograph. The white walls of Taktsang monastery show through the cloud on a steep, wooded cliff."><img class="" src="images/taktsang-monastery-in-cloud.jpg" width="1206" height="2144" alt="The white walls of Taktsang monastery show through the cloud on a steep, wooded cliff." loading="lazy"></button></figure></div>
+<div class="row libraries"><figure id="library"><button class="show" type="button" data-name="The library" aria-haspopup="dialog" aria-label="Enlarge photograph. Long white lamps hang between curved library shelves above a seating area on the floor below."><img class="trim" src="images/hanging-lights-in-library.jpg" width="1206" height="2144" alt="Long white lamps hang between curved library shelves above a seating area on the floor below." loading="lazy"></button></figure><figure id="reading-room"><button class="show" type="button" data-name="The reading room" aria-haspopup="dialog" aria-label="Enlarge photograph. An orange U-shaped table curves around the library floor beneath tall bookcases and arched windows."><img class="" src="images/library-orange-table.jpg" width="1206" height="2144" alt="An orange U-shaped table curves around the library floor beneath tall bookcases and arched windows." loading="lazy"></button></figure></div>
+<div class="row solo cliff"><figure id="taktsang"><button class="show" type="button" data-name="Taktsang" aria-haspopup="dialog" aria-label="Enlarge photograph. The white walls of Taktsang monastery show through the cloud on a steep, wooded cliff."><img class="" src="images/taktsang-monastery-in-cloud.jpg" width="1206" height="2144" alt="The white walls of Taktsang monastery show through the cloud on a steep, wooded cliff." loading="lazy"></button></figure></div>
 <div class="row solo small"><figure id="lake"><button class="show" type="button" data-name="The lake" aria-haspopup="dialog" aria-label="Enlarge photograph. Overhanging branches frame a blue lake. A low line of trees runs along the far bank."><img class="" src="images/lake-under-branches.jpg" width="1206" height="2144" alt="Overhanging branches frame a blue lake. A low line of trees runs along the far bank." loading="lazy"></button></figure></div>
 <div class="row diptych tide"><figure id="boat"><button class="show" type="button" data-name="The boat" aria-haspopup="dialog" aria-label="Enlarge photograph. A small white boat floats in clear blue water off a row of houses. Rocks are visible below the surface."><img class="" src="images/white-boat-in-blue-water.jpg" width="1206" height="2144" alt="A small white boat floats in clear blue water off a row of houses. Rocks are visible below the surface." loading="lazy"></button></figure><figure id="shore"><button class="show" type="button" data-name="The shore" aria-haspopup="dialog" aria-label="Enlarge photograph. Foam washes between black rocks and across wet sand, seen from above."><img class="" src="images/surf-on-rocky-shore.jpg" width="1206" height="2144" alt="Foam washes between black rocks and across wet sand, seen from above." loading="lazy"></button></figure></div>
 <div class="row solo end"><figure id="sea"><button class="show" type="button" data-name="The sea" aria-haspopup="dialog" aria-label="Enlarge photograph. Open sea under grey clouds. A strip of blue sky runs just above the horizon."><img class="" src="images/open-sea-under-clouds.jpg" width="1206" height="2144" alt="Open sea under grey clouds. A strip of blue sky runs just above the horizon." loading="lazy"></button></figure></div></main>
@@ -446,7 +477,12 @@ aside{position:sticky;top:var(--gutter)}
   if(!f)return;
   if(compact.matches)expand(false);
   focus=hover=null;display();
-  f.querySelector('button').focus({preventScroll:true});
+  const button=f.querySelector('button');
+  button.focus({preventScroll:true});
+  setTimeout(()=>{
+    if(location.hash===a.hash && document.activeElement===document.body)
+      button.focus({preventScroll:true});
+  },0);
   schedule();
  }));
  function resize(){expand(!compact.matches);schedule()}
